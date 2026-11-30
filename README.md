@@ -33,3 +33,6 @@ Projeto acadêmico (Disciplina: Banco de Dados, Etapa C3, Semestre 2026/2, Prof.
 ## Relatórios Estatísticos (Aggregation Pipeline)
 1. **Contagem de Recursos por Situação:** Agrupamento via `$group`.
 2. **Relatório Detalhado de Acessibilidade:** Junção das coleções via `$lookup` e `$unwind`.
+
+## Link do Vídeo
+https://youtu.be/z12vNXxsH0E
